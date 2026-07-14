@@ -1,0 +1,45 @@
+.test-page {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  color: #111;
+  background: #fff;
+  min-height: 100vh;
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.65;
+}
+
+.test-page__eyebrow {
+  margin: 0 0 1.5rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.875rem;
+}
+
+.test-page__eyebrow a {
+  color: #555;
+}
+
+.test-page__eyebrow a:hover {
+  color: #111;
+}
+
+.test-page h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.test-page__lead {
+  margin: 0 0 1.5rem;
+  font-size: 1.125rem;
+  color: #333;
+}
+
+.test-page p {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: #444;
+}
